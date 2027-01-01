@@ -1,45 +1,37 @@
 {
-  "name": "typescript-app",
+  "name": "client",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
   "dependencies": {
-    "axios": "^0.18.1",
+    "auth0-js": "^9.31.1",
+    "axios": "^1.13.2",
     "dateformat": "^3.0.3",
-    "immutability-helper": "^3.0.1",
-    "middy": "^0.34.0",
-    "react": "^16.13.0",
-    "react-dom": "^16.13.0",
-    "react-router-dom": "^5.1.2",
-    "react-scripts": "2.1.8",
-    "semantic-ui-css": "^2.4.1",
-    "semantic-ui-react": "^0.86.0",
-    "styled-components": "^4.4.1"
+    "history": "^4.10.1",
+    "immutability-helper": "^3.1.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^5.3.4",
+    "semantic-ui-css": "^2.5.0",
+    "semantic-ui-react": "^2.1.5",
+    "styled-components": "^5.3.11"
   },
   "devDependencies": {
-    "@types/axios": "^0.14.0",
-    "@types/dateformat": "^3.0.1",
-    "@types/jest": "24.0.11",
-    "@types/node": "11.13.4",
-    "@types/react": "16.8.13",
-    "@types/react-dom": "16.8.4",
-    "@types/react-router-dom": "^4.3.5",
-    "@types/styled-components": "^4.4.3",
-    "auth0-js": "^9.12.2",
-    "typescript": "3.4.3"
-  },
-  "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": "react-app"
-  },
-  "browserslist": [
-    ">0.2%",
-    "not dead",
-    "not ie <= 11",
-    "not op_mini all"
-  ]
+    "@types/auth0-js": "^9.21.4",
+    "@types/dateformat": "^5.0.3",
+    "@types/history": "^4.7.11",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/react-router-dom": "^5.3.3",
+    "@types/styled-components": "^5.1.34",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^8.4.6"
+  }
 }
