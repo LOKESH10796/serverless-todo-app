@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "auth0-js": "^9.31.1",
+    "auth0-js": "^10.0.0",
     "axios": "^1.13.2",
     "dateformat": "^3.0.3",
     "history": "^4.10.1",
